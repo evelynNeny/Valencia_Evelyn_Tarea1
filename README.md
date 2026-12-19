@@ -129,7 +129,7 @@ Historial de commits de Git.
 
 Enlace al video de demostración (máximo 1 minuto):
 
-[Pegar aquí el enlace al video]
+https://drive.google.com/file/d/1qNPx1igPdYEMLnmH_UpRzTRu-0rrF8B9/view?usp=sharing
 
 13. Documentación oficial
 Azure Blob Services en Bicep
