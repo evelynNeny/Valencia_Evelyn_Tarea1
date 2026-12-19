@@ -1,0 +1,48 @@
+{
+  "predictedResources": [
+    {
+      "id": "[resourceId(subscription().subscriptionId, resourceGroup().name, 'Microsoft.Storage/storageAccounts', 'andinaiactdev001')]",
+      "type": "Microsoft.Storage/storageAccounts",
+      "name": "andinaiactdev001",
+      "apiVersion": "2023-05-01",
+      "location": "eastus",
+      "sku": {
+        "name": "Standard_LRS"
+      },
+      "kind": "StorageV2",
+      "properties": {
+        "accessTier": "Hot",
+        "allowBlobPublicAccess": false,
+        "supportsHttpsTrafficOnly": true,
+        "minimumTlsVersion": "TLS1_2",
+        "publicNetworkAccess": "Enabled"
+      }
+    },
+    {
+      "id": "[resourceId(subscription().subscriptionId, resourceGroup().name, 'Microsoft.Storage/storageAccounts/blobServices', 'andinaiactdev001', 'default')]",
+      "type": "Microsoft.Storage/storageAccounts/blobServices",
+      "name": "andinaiactdev001/default",
+      "apiVersion": "2023-05-01",
+      "properties": {
+        "deleteRetentionPolicy": {
+          "enabled": true,
+          "days": 7
+        }
+      }
+    },
+    {
+      "id": "[resourceId(subscription().subscriptionId, resourceGroup().name, 'Microsoft.Storage/storageAccounts/blobServices/containers', 'andinaiactdev001', 'default', 'documentos-dev')]",
+      "type": "Microsoft.Storage/storageAccounts/blobServices/containers",
+      "name": "andinaiactdev001/default/documentos-dev",
+      "apiVersion": "2023-05-01",
+      "properties": {
+        "publicAccess": "None"
+      }
+    }
+  ],
+  "diagnostics": [],
+  "outputs": {
+    "configuredRetentionDays": 7,
+    "deployedEnvironment": "dev"
+  }
+}
